@@ -16,7 +16,7 @@
 
 ## 📘 Course Overview
 
-**Grokking Relational Database Design** started as [a book published by Manning Publications](https://mng.bz/PRER) in 2024 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in mid-2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
+**Grokking Relational Database Design** started as [a book published by Manning Publications](https://mng.bz/PRER) in April 2025 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in August 2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
 
 This course offers a deep dive into relational database design principles, best practices, and real-world applications. The curriculum starts by covering the minimum necessary of **SQL**, then dives into core concepts of relational database design, including **entity-relationship (ER) modeling**, **normalization**, **indexing strategies**, and **query optimization**. This course is organized into eight weekly modules. Each week includes curated lecture videos, quizzes, and hands-on coding labs with automated feedback to ensure practical mastery. You can:
 
@@ -67,8 +67,8 @@ This course is more than just lecture videos — it's a full learning experience
 | Week  | Topic | Videos | Assignments|
 |-------|-------|--------|------------|
 | Week 1 | Introduction to SQL | [Relational Databases for Beginners — Tables, Entities, Keys & SQL](https://youtu.be/p5W4cVlVKqQ) | |
-| | | [SQL Filtering & Aggregation](https://youtu.be/RyWW2L_JkMQ) | [Quiz 1](https://docs.google.com/document/d/1mSTq1SG95EhFbo76O0npRQvVeG0CYqWGbRSFUt79n7o/edit?usp=sharing) |
-| | | [SQL Table Commands](https://youtu.be/0P6L8DND9mc) | |
+| | | [SQL Filtering & Aggregation](https://youtu.be/RyWW2L_JkMQ) | |
+| | | [SQL Table Commands](https://youtu.be/0P6L8DND9mc) | [Quiz 1](https://docs.google.com/document/d/1mSTq1SG95EhFbo76O0npRQvVeG0CYqWGbRSFUt79n7o/edit?usp=sharing) |
 | Week 2 | Querying related tables | [Foreign Keys in SQL](https://youtu.be/2y5-FCxPprU) |
 | | | [How SQL JOINs Work](https://youtu.be/4fV73YNISck) | [Quiz 2](https://docs.google.com/document/d/124zhvOYAAM-CMtpjJS796FAtwXEJCfmv0oD0ynzriek/edit?usp=sharing) |
 | | | [How to learn SQL on your own](https://youtu.be/-C_qRP_GgJ0) | |
@@ -83,7 +83,7 @@ This course is more than just lecture videos — it's a full learning experience
 | | | [One-to-One Relationships](https://youtu.be/-_Hd_GPQOhQ) | |
 | | | [One-to-Many Relationships](https://youtu.be/wio0Nzzs7ws) | [Quiz 6](https://docs.google.com/document/d/1yxHbHpghFsUBjo1DOar1zM2bWRdewMiwMalBIOZDEfM/edit?usp=sharing) |
 | | | [Many-to-Many Relationships](https://youtu.be/E7bBB64dWR8) | [Assignment 1](https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing) |
-| | | [Strong vs Weak Entity](https://youtu.be/xidQ3qJTpdk) | [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
+| | | [Strong vs Weak Entities](https://youtu.be/xidQ3qJTpdk) | [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
 | Week 6 | Normalization | [First Normal Form - Primary Keys and Atomic Values](https://youtu.be/TBl15NIWY7M) | |
 | | | [Second Normal Form - Partial Keys](https://youtu.be/4clZ-n-gTc0) | |
 | | | [Third Normal Form - Transitive Dependencies](https://youtu.be/LXDYA6e4Scg) | |
