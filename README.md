@@ -75,7 +75,7 @@ This course is more than just lecture videos — it's a full learning experience
 | Week 3 | Overview of database design | [Database Design Goals](https://youtu.be/oQ8ZSdCjW2g) | |
 | | | [Database Design Lifecycle](https://youtu.be/yGZrgtzMg24) | |
 | | | [From Real-World Ideas to Tables](https://youtu.be/KCXdUeL9uis) | [Quiz 3](https://docs.google.com/document/d/1ncB9W9wnSYa34WHh3ls5D8QJ0Pq0cr6VU-xWpwwUD5Q/edit?usp=sharing) |
-| Week 4 | Entities, attributes, and data types | | [Primary Key, Candidate Key, and Super Key](https://youtu.be/2xiICTdpblk) | [Quiz 4](https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing) |
+| Week 4 | Entities, attributes, and data types | [Primary Key, Candidate Key, and Super Key](https://youtu.be/2xiICTdpblk) | [Quiz 4](https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing) |
 | | | [SQL String Data Type](https://youtu.be/prj-JgZrTXw) | |
 | | | [SQL Numeric Data Types](https://youtu.be/aADY0-KQWSA) |
 | | | [SQL Date and Time Data Types](https://youtu.be/yTZoDGACZHs) | [Quiz 5](https://docs.google.com/document/d/1Ovw6qLgP1iCat2UHCjGRWdLgfhK8KprZIFstyC-fo-Q/edit?usp=sharing) |
