@@ -67,10 +67,10 @@ This course is more than just lecture videos — it's a full learning experience
 <table>
   <thead>
     <tr>
-      <th style="min-width: 80px;">Week</th>
+      <th style="min-width: 80px; white-space: nowrap;">Week</th>
       <th>Topic</th>
       <th>Videos</th>
-      <th style="min-width: 120px;">Assignments</th>
+      <th style="min-width: 120px; white-space: nowrap;">Assignments</th>
     </tr>
   </thead>
   <tbody>
