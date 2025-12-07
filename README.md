@@ -16,7 +16,7 @@
 
 ## 📘 Course Overview
 
-**Grokking Relational Database Design** started as [a book published by Manning Publications](https://mng.bz/PRER) in April 2025 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in August 2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
+[**Grokking Relational Database Design**](https://mng.bz/PRER) started as [a book published by Manning Publications](https://mng.bz/PRER) in April 2025 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in August 2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
 
 This course offers a deep dive into relational database design principles, best practices, and real-world applications. The curriculum starts by covering the minimum necessary of **SQL**, then dives into core concepts of relational database design, including **entity-relationship (ER) modeling**, **normalization**, **indexing strategies**, and **query optimization**. This course is organized into eight weekly modules. Each week includes curated lecture videos, quizzes, and hands-on coding labs with automated feedback to ensure practical mastery. You can:
 
@@ -85,14 +85,14 @@ This course is more than just lecture videos — it's a full learning experience
 | | | [Many-to-Many Relationships](https://youtu.be/E7bBB64dWR8) | [Assignment&nbsp;1](https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing) |
 | | | [Strong vs Weak Entities](https://youtu.be/xidQ3qJTpdk) | [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
 | Week&nbsp;6 | Normalization | [First Normal Form - Primary Keys and Atomic Values](https://youtu.be/TBl15NIWY7M) | |
-| | | [Second Normal Form - Partial Keys](https://youtu.be/4clZ-n-gTc0) | |
+| | | [Second Normal Form - Partial Keys and Functional Dependencies](https://youtu.be/4clZ-n-gTc0) | |
 | | | [Third Normal Form - Transitive Dependencies](https://youtu.be/LXDYA6e4Scg) | |
 | | | [The Untold Story of BCNF](https://youtu.be/rAu91apIU5M) | [Quiz 8](https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing) |
 | Week&nbsp;7 | Constraints | [Primary Key vs Unique Constraints](https://youtu.be/jh3XCEnPMY8) | |
 | | | [Foreign Key Constraints - ON DELETE & ON UPDATE](https://youtu.be/ZpQIwA47NRM) | |
 | | | [Other Constraints: NOT NULL, DEFAULT, and CHECK](https://youtu.be/vkk1yjVb40w) | [Quiz 9](https://docs.google.com/document/d/1ghW_vhM6EBjpZwaLyD5Esi3DQa8_DwiQjXaqxfi80sU/edit?usp=sharing) |
 | Week&nbsp;8 | Security and Optimization | [Access Control, Hashing & Encryption](https://youtu.be/ioW_2FOcvL0) | |
-| | | [B-Tree vs Full-Text Index](https://youtu.be/_pKudLsENYg) | [Assignment&nbsp;2](https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing) |
+| | | [B-Tree vs Full-Text Indexes](https://youtu.be/_pKudLsENYg) | [Assignment&nbsp;2](https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing) |
 | | | [Denormalization](https://youtu.be/NPGEDDr5MUo) | [Quiz 10](https://docs.google.com/document/d/1VXB7rMIFFMoED3MzUf0ryfPOZFKoeSF8aGDjv2ImDN4/edit?usp=sharing) |
 
 The answers and sample solutions for the quizzes and writing assignments are provided in the [answers.md](answers.md) file for your reference. Please try to solve each question on your own before looking at the answers.
