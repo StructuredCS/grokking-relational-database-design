@@ -1,7 +1,7 @@
 # Grokking Relational Database Design
 
 <p align="center">
-    <img src="course-overview.png" alt="Course Cover" width="600">
+    <img src="course-overview.svg" alt="Course Cover" width="600">
 </p>
 
 ## Table of Contents
@@ -16,7 +16,7 @@
 
 ## 📘 Course Overview
 
-**Grokking Relational Database Design** started as a book published by Manning Publications in 2024 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in mid-2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
+**Grokking Relational Database Design** started as [a book published by Manning Publications](https://mng.bz/PRER) in 2024 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in mid-2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
 
 This course offers a deep dive into relational database design principles, best practices, and real-world applications. The curriculum starts by covering the minimum necessary of **SQL**, then dives into core concepts of relational database design, including **entity-relationship (ER) modeling**, **normalization**, **indexing strategies**, and **query optimization**. This course is organized into eight weekly modules. Each week includes curated lecture videos, quizzes, and hands-on coding labs with automated feedback to ensure practical mastery. You can:
 
@@ -66,36 +66,34 @@ This course is more than just lecture videos — it's a full learning experience
 
 | Week | Topic | Videos | Assignments |
 |------|-------|--------|-------------|
-| Week 1 | Introduction to SQL | [Relational Databases for Beginners — Tables, Entities, Keys & SQL](https://youtu.be/p5W4cVlVKqQ) | |
-| | | [SQL Filtering & Aggregation Made Easy](https://youtu.be/RyWW2L_JkMQ) | [Quiz 1](https://docs.google.com/document/d/1mSTq1SG95EhFbo76O0npRQvVeG0CYqWGbRSFUt79n7o/edit?usp=sharing) |
-| | | [Master SQL Table Commands](https://youtu.be/0P6L8DND9mc) | |
+| Week 1 | Introduction to SQL | [Tables, Entities, Keys & SQL](https://youtu.be/p5W4cVlVKqQ) | |
+| | | [SQL Filtering & Aggregation](https://youtu.be/RyWW2L_JkMQ) | [Quiz 1](https://docs.google.com/document/d/1mSTq1SG95EhFbo76O0npRQvVeG0CYqWGbRSFUt79n7o/edit?usp=sharing) |
+| | | [SQL Table Commands](https://youtu.be/0P6L8DND9mc) | |
 | Week 2 | Querying related tables | [Foreign Keys in SQL](https://youtu.be/2y5-FCxPprU) |
-| | | [How SQL JOINs Actually Work](https://youtu.be/4fV73YNISck) | [Quiz 2](https://docs.google.com/document/d/124zhvOYAAM-CMtpjJS796FAtwXEJCfmv0oD0ynzriek/edit?usp=sharing) |
-| | | [How to learn more SQL on your own](https://youtu.be/-C_qRP_GgJ0) | |
-| Week 3 | Overview of database design | [5 Database Design Goals You Must Get Right](https://youtu.be/oQ8ZSdCjW2g) | |
-| | | [The Database Design Lifecycle: Three Steps You Need to Know](https://youtu.be/yGZrgtzMg24) | [Quiz 3](https://docs.google.com/document/d/1ncB9W9wnSYa34WHh3ls5D8QJ0Pq0cr6VU-xWpwwUD5Q/edit?usp=sharing) |
-| Week 4 | Entities, attributes, and data types | [How to Turn Real-World Ideas into Database Tables](https://youtu.be/KCXdUeL9uis) | |
-| | | | [How to Pick the Best Primary Key - Primary Key, Candidate Key, and Super Key](https://youtu.be/2xiICTdpblk) | [Quiz 4](https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing) |
-| | | [Don't Use the Wrong SQL String Type](https://youtu.be/prj-JgZrTXw) | |
-| | | [The FLOAT Mistake That Crashed a Stock Exchange](https://youtu.be/aADY0-KQWSA) |
-| | | [SQL Date and Time Types Explained](https://youtu.be/yTZoDGACZHs) | [Quiz 5](https://docs.google.com/document/d/1Ovw6qLgP1iCat2UHCjGRWdLgfhK8KprZIFstyC-fo-Q/edit?usp=sharing) |
-| Week 5 | Relationships | [How to Connect Entities in an ER Diagram](https://youtu.be/eEnz_UqfHco) | |
-| | | [What are One-to-One Relationships in ER Diagrams?](https://youtu.be/-_Hd_GPQOhQ) | |
-| | | [One-to-Many Relationships in Database Design Explained Simply](https://youtu.be/wio0Nzzs7ws) | [Quiz 6](https://docs.google.com/document/d/1yxHbHpghFsUBjo1DOar1zM2bWRdewMiwMalBIOZDEfM/edit?usp=sharing) |
-| | | [How to Handle Many-to-Many Relationships in Database Design](https://youtu.be/E7bBB64dWR8) | |
-| | | [When NOT to Use Weak Entities - Strong vs Weak Entity Explained](https://youtu.be/xidQ3qJTpdk) | [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
-| | | | [Assignment 1](https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing) |
-| Week 6 | Normalization | [What Every Normalized Table Must Have: Primary Keys and Atomic Values](https://youtu.be/TBl15NIWY7M) | |
-| | | [Second Normal Form (2NF) Explained Simply](https://youtu.be/4clZ-n-gTc0) | |
-| | | [Third Normal Form (3NF) Explained - How to Fix Transitive Dependencies](https://youtu.be/LXDYA6e4Scg) | |
-| | | [Why 3NF Wasn't Good Enough — The Untold Story of BCNF](https://youtu.be/rAu91apIU5M) | [Quiz 8](https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing) |
-| Week 7 | Constraints | [Primary Key vs Unique Constraints – What's the Real Difference?](https://youtu.be/jh3XCEnPMY8) | |
-| | | [Foreign Key Constraint in SQL: A Beginner's Guide to ON DELETE & ON UPDATE](https://youtu.be/ZpQIwA47NRM) | |
-| | | [Other Constraints You Must Know: NOT NULL, DEFAULT, and CHECK Explained](https://youtu.be/vkk1yjVb40w) | [Quiz 9](https://docs.google.com/document/d/1ghW_vhM6EBjpZwaLyD5Esi3DQa8_DwiQjXaqxfi80sU/edit?usp=sharing) |
-| Week 8 | Security and Optimization | [Access Control, Hashing & Encryption for Developers](https://youtu.be/ioW_2FOcvL0) | |
-| | | [B-Tree vs Full-Text Index with Real Examples](https://youtu.be/_pKudLsENYg) | |
-| | | [Understanding Denormalization in Database Design](https://youtu.be/NPGEDDr5MUo) | [Quiz 10](https://docs.google.com/document/d/1VXB7rMIFFMoED3MzUf0ryfPOZFKoeSF8aGDjv2ImDN4/edit?usp=sharing) |
-| | | | [Assignment 2](https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing) |
+| | | [How SQL JOINs Work](https://youtu.be/4fV73YNISck) | [Quiz 2](https://docs.google.com/document/d/124zhvOYAAM-CMtpjJS796FAtwXEJCfmv0oD0ynzriek/edit?usp=sharing) |
+| | | [How to learn SQL on your own](https://youtu.be/-C_qRP_GgJ0) | |
+| Week 3 | Overview of database design | [Database Design Goals](https://youtu.be/oQ8ZSdCjW2g) | |
+| | | [Database Design Lifecycle](https://youtu.be/yGZrgtzMg24) | |
+| | | [From Real-World Ideas to Tables](https://youtu.be/KCXdUeL9uis) | [Quiz 3](https://docs.google.com/document/d/1ncB9W9wnSYa34WHh3ls5D8QJ0Pq0cr6VU-xWpwwUD5Q/edit?usp=sharing) |
+| Week 4 | Entities, attributes, and data types | | [Primary Key, Candidate Key, and Super Key](https://youtu.be/2xiICTdpblk) | [Quiz 4](https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing) |
+| | | [SQL String Data Type](https://youtu.be/prj-JgZrTXw) | |
+| | | [SQL Numeric Data Types](https://youtu.be/aADY0-KQWSA) |
+| | | [SQL Date and Time Data Types](https://youtu.be/yTZoDGACZHs) | [Quiz 5](https://docs.google.com/document/d/1Ovw6qLgP1iCat2UHCjGRWdLgfhK8KprZIFstyC-fo-Q/edit?usp=sharing) |
+| Week 5 | Relationships | [Connecting Entities in an ER Diagram](https://youtu.be/eEnz_UqfHco) | |
+| | | [One-to-One Relationships](https://youtu.be/-_Hd_GPQOhQ) | |
+| | | [One-to-Many Relationships](https://youtu.be/wio0Nzzs7ws) | [Quiz 6](https://docs.google.com/document/d/1yxHbHpghFsUBjo1DOar1zM2bWRdewMiwMalBIOZDEfM/edit?usp=sharing) |
+| | | [Many-to-Many Relationships](https://youtu.be/E7bBB64dWR8) | [Assignment 1](https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing) |
+| | | [Strong vs Weak Entity](https://youtu.be/xidQ3qJTpdk) | [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
+| Week 6 | Normalization | [First Normal Form](https://youtu.be/TBl15NIWY7M) | |
+| | | [Second Normal Form](https://youtu.be/4clZ-n-gTc0) | |
+| | | [Third Normal Form](https://youtu.be/LXDYA6e4Scg) | |
+| | | [The Untold Story of BCNF](https://youtu.be/rAu91apIU5M) | [Quiz 8](https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing) |
+| Week 7 | Constraints | [Primary Key vs Unique Constraints](https://youtu.be/jh3XCEnPMY8) | |
+| | | [Foreign Key Constraints](https://youtu.be/ZpQIwA47NRM) | |
+| | | [Other Constraints: NOT NULL, DEFAULT, and CHECK](https://youtu.be/vkk1yjVb40w) | [Quiz 9](https://docs.google.com/document/d/1ghW_vhM6EBjpZwaLyD5Esi3DQa8_DwiQjXaqxfi80sU/edit?usp=sharing) |
+| Week 8 | Security and Optimization | [Access Control, Hashing & Encryption](https://youtu.be/ioW_2FOcvL0) | |
+| | | [B-Tree vs Full-Text Index](https://youtu.be/_pKudLsENYg) | [Assignment 2](https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing) |
+| | | [Denormalization](https://youtu.be/NPGEDDr5MUo) | [Quiz 10](https://docs.google.com/document/d/1VXB7rMIFFMoED3MzUf0ryfPOZFKoeSF8aGDjv2ImDN4/edit?usp=sharing) |
 
 The answers and sample solutions for the quizzes and writing assignments are provided in the [answers.md](answers.md) file for your reference. Please try to solve each question on your own before looking at the answers.
 
