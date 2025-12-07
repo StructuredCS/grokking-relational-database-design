@@ -64,186 +64,36 @@ This course is more than just lecture videos — it's a full learning experience
 * One or more quizzes
 * Other assignments such as database design and implementation exercises
 
-<table>
-  <thead>
-    <tr>
-      <th style="min-width: 80px; white-space: nowrap;">Week</th>
-      <th>Topic</th>
-      <th>Videos</th>
-      <th style="min-width: 120px; white-space: nowrap;">Assignments</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="white-space: nowrap;">Week 1</td>
-      <td>Introduction to SQL</td>
-      <td><a href="https://youtu.be/p5W4cVlVKqQ">Relational Databases for Beginners — Tables, Entities, Keys & SQL</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/RyWW2L_JkMQ">SQL Filtering & Aggregation</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1mSTq1SG95EhFbo76O0npRQvVeG0CYqWGbRSFUt79n7o/edit?usp=sharing">Quiz 1</a></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/0P6L8DND9mc">SQL Table Commands</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 2</td>
-      <td>Querying related tables</td>
-      <td><a href="https://youtu.be/2y5-FCxPprU">Foreign Keys in SQL</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/4fV73YNISck">How SQL JOINs Work</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/124zhvOYAAM-CMtpjJS796FAtwXEJCfmv0oD0ynzriek/edit?usp=sharing">Quiz 2</a></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/-C_qRP_GgJ0">How to learn SQL on your own</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 3</td>
-      <td>Overview of database design</td>
-      <td><a href="https://youtu.be/oQ8ZSdCjW2g">Database Design Goals</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/yGZrgtzMg24">Database Design Lifecycle</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/KCXdUeL9uis">From Real-World Ideas to Tables</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1ncB9W9wnSYa34WHh3ls5D8QJ0Pq0cr6VU-xWpwwUD5Q/edit?usp=sharing">Quiz 3</a></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 4</td>
-      <td>Entities, attributes, and data types</td>
-      <td><a href="https://youtu.be/2xiICTdpblk">Primary Key, Candidate Key, and Super Key</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing">Quiz 4</a></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/prj-JgZrTXw">Don't Use the Wrong SQL String Type</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/aADY0-KQWSA">The FLOAT Mistake That Crashed a Stock Exchange</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/yTZoDGACZHs">SQL Date and Time Types Explained</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1Ovw6qLgP1iCat2UHCjGRWdLgfhK8KprZIFstyC-fo-Q/edit?usp=sharing">Quiz 5</a></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 5</td>
-      <td>Relationships</td>
-      <td><a href="https://youtu.be/eEnz_UqfHco">Connecting Entities in an ER Diagram</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/-_Hd_GPQOhQ">One-to-One Relationships</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/wio0Nzzs7ws">One-to-Many Relationships</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1yxHbHpghFsUBjo1DOar1zM2bWRdewMiwMalBIOZDEfM/edit?usp=sharing">Quiz 6</a></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/E7bBB64dWR8">Many-to-Many Relationships</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing">Assignment 1</a></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/xidQ3qJTpdk">Strong vs Weak Entity</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing">Quiz 7</a></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 6</td>
-      <td>Normalization</td>
-      <td><a href="https://youtu.be/TBl15NIWY7M">First Normal Form - Primary Keys and Atomic Values</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/4clZ-n-gTc0">Second Normal Form - Partial Keys</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/LXDYA6e4Scg">Third Normal Form - Transitive Dependencies</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/rAu91apIU5M">The Untold Story of BCNF</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing">Quiz 8</a></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 7</td>
-      <td>Constraints</td>
-      <td><a href="https://youtu.be/jh3XCEnPMY8">Primary Key vs Unique Constraints</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/ZpQIwA47NRM">Foreign Key Constraints - ON DELETE & ON UPDATE</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/vkk1yjVb40w">Other Constraints: NOT NULL, DEFAULT, and CHECK</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1ghW_vhM6EBjpZwaLyD5Esi3DQa8_DwiQjXaqxfi80sU/edit?usp=sharing">Quiz 9</a></td>
-    </tr>
-    <tr>
-      <td style="white-space: nowrap;">Week 8</td>
-      <td>Security and Optimization</td>
-      <td><a href="https://youtu.be/ioW_2FOcvL0">Access Control, Hashing & Encryption</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/_pKudLsENYg">B-Tree vs Full-Text Index</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing">Assignment 2</a></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td><a href="https://youtu.be/NPGEDDr5MUo">Denormalization</a></td>
-      <td style="white-space: nowrap;"><a href="https://docs.google.com/document/d/1VXB7rMIFFMoED3MzUf0ryfPOZFKoeSF8aGDjv2ImDN4/edit?usp=sharing">Quiz 10</a></td>
-    </tr>
-  </tbody>
-</table>
+| Week  | Topic | Videos | Assignments|
+|-------|-------|--------|------------|
+| Week 1 | Introduction to SQL | [Relational Databases for Beginners — Tables, Entities, Keys & SQL](https://youtu.be/p5W4cVlVKqQ) | |
+| | | [SQL Filtering & Aggregation](https://youtu.be/RyWW2L_JkMQ) | [Quiz 1](https://docs.google.com/document/d/1mSTq1SG95EhFbo76O0npRQvVeG0CYqWGbRSFUt79n7o/edit?usp=sharing) |
+| | | [SQL Table Commands](https://youtu.be/0P6L8DND9mc) | |
+| Week 2 | Querying related tables | [Foreign Keys in SQL](https://youtu.be/2y5-FCxPprU) |
+| | | [How SQL JOINs Work](https://youtu.be/4fV73YNISck) | [Quiz 2](https://docs.google.com/document/d/124zhvOYAAM-CMtpjJS796FAtwXEJCfmv0oD0ynzriek/edit?usp=sharing) |
+| | | [How to learn SQL on your own](https://youtu.be/-C_qRP_GgJ0) | |
+| Week 3 | Overview of database design | [Database Design Goals](https://youtu.be/oQ8ZSdCjW2g) | |
+| | | [Database Design Lifecycle](https://youtu.be/yGZrgtzMg24) | |
+| | | [From Real-World Ideas to Tables](https://youtu.be/KCXdUeL9uis) | [Quiz 3](https://docs.google.com/document/d/1ncB9W9wnSYa34WHh3ls5D8QJ0Pq0cr6VU-xWpwwUD5Q/edit?usp=sharing) |
+| Week 4 | Entities, attributes, and data types | [Primary Key, Candidate Key, and Super Key](https://youtu.be/2xiICTdpblk) | [Quiz 4](https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing) |
+| | | [Don't Use the Wrong SQL String Type](https://youtu.be/prj-JgZrTXw) | |
+| | | [The FLOAT Mistake That Crashed a Stock Exchange](https://youtu.be/aADY0-KQWSA) |
+| | | [SQL Date and Time Types Explained](https://youtu.be/yTZoDGACZHs) | [Quiz 5](https://docs.google.com/document/d/1Ovw6qLgP1iCat2UHCjGRWdLgfhK8KprZIFstyC-fo-Q/edit?usp=sharing) |
+| Week 5 | Relationships | [Connecting Entities in an ER Diagram](https://youtu.be/eEnz_UqfHco) | |
+| | | [One-to-One Relationships](https://youtu.be/-_Hd_GPQOhQ) | |
+| | | [One-to-Many Relationships](https://youtu.be/wio0Nzzs7ws) | [Quiz 6](https://docs.google.com/document/d/1yxHbHpghFsUBjo1DOar1zM2bWRdewMiwMalBIOZDEfM/edit?usp=sharing) |
+| | | [Many-to-Many Relationships](https://youtu.be/E7bBB64dWR8) | [Assignment 1](https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing) |
+| | | [Strong vs Weak Entity](https://youtu.be/xidQ3qJTpdk) | [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
+| Week 6 | Normalization | [First Normal Form - Primary Keys and Atomic Values](https://youtu.be/TBl15NIWY7M) | |
+| | | [Second Normal Form - Partial Keys](https://youtu.be/4clZ-n-gTc0) | |
+| | | [Third Normal Form - Transitive Dependencies](https://youtu.be/LXDYA6e4Scg) | |
+| | | [The Untold Story of BCNF](https://youtu.be/rAu91apIU5M) | [Quiz 8](https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing) |
+| Week 7 | Constraints | [Primary Key vs Unique Constraints](https://youtu.be/jh3XCEnPMY8) | |
+| | | [Foreign Key Constraints - ON DELETE & ON UPDATE](https://youtu.be/ZpQIwA47NRM) | |
+| | | [Other Constraints: NOT NULL, DEFAULT, and CHECK](https://youtu.be/vkk1yjVb40w) | [Quiz 9](https://docs.google.com/document/d/1ghW_vhM6EBjpZwaLyD5Esi3DQa8_DwiQjXaqxfi80sU/edit?usp=sharing) |
+| Week 8 | Security and Optimization | [Access Control, Hashing & Encryption](https://youtu.be/ioW_2FOcvL0) | |
+| | | [B-Tree vs Full-Text Index](https://youtu.be/_pKudLsENYg) | [Assignment 2](https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing) |
+| | | [Denormalization](https://youtu.be/NPGEDDr5MUo) | [Quiz 10](https://docs.google.com/document/d/1VXB7rMIFFMoED3MzUf0ryfPOZFKoeSF8aGDjv2ImDN4/edit?usp=sharing) |
 
 The answers and sample solutions for the quizzes and writing assignments are provided in the [answers.md](answers.md) file for your reference. Please try to solve each question on your own before looking at the answers.
 
