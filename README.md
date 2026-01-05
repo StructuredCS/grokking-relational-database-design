@@ -24,7 +24,7 @@ This course offers a deep dive into relational database design principles, best 
 * Or follow along with [the course structure below](#-weekly-content--interactive-assignments)
 * Or jump into topics that interest you most using [the content table below](#-weekly-content--interactive-assignments)
 
-While the video lectures are designed to be self-contained for modular learning, the book provides a more cohesive experience by tracing a single, complex design example and its intricate nuances across multiple chapters. If you wish to explore these advanced details in depth, you can [purchase the book here]([https://www.manning.com/books/grokking-relational-database-design](https://mng.bz/PRER).
+While the video lectures are designed to be self-contained for modular learning, the book provides a more cohesive experience by tracing a single, complex design example and its intricate nuances across multiple chapters. If you wish to explore these advanced details in depth, you can [purchase the book here](https://mng.bz/PRER).
 
 If you find this course helpful, consider giving this repo a star ⭐️, sharing it with your network, and subscribing to [**@StructuredCS on YouTube**](https://www.youtube.com/@structuredcs). Your support helps more learners discover quality, accessible resources. 
 
