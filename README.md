@@ -16,13 +16,15 @@
 
 ## 📘 Course Overview
 
-[**Grokking Relational Database Design**](https://mng.bz/PRER) started as [a book published by Manning Publications](https://mng.bz/PRER) in April 2025 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in August 2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
+Grokking Relational Database Design started as [a book published by Manning Publications](https://mng.bz/PRER) in April 2025 (I am the lead author of the book; [more about me](https://qhao.info)). Starting in August 2025, I have gradually expanded the book into **a full open-access course** with video lectures, quizzes, and hands-on database design projects. This means the comprehensive educational material is now freely available to anyone interested in mastering professional database design.
 
 This course offers a deep dive into relational database design principles, best practices, and real-world applications. The curriculum starts by covering the minimum necessary of **SQL**, then dives into core concepts of relational database design, including **entity-relationship (ER) modeling**, **normalization**, **indexing strategies**, and **query optimization**. This course is organized into eight weekly modules. Each week includes curated lecture videos, quizzes, and hands-on coding labs with automated feedback to ensure practical mastery. You can:
 
 * [Binge watch the full playlist](https://www.youtube.com/playlist?list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj)
 * Or follow along with [the course structure below](#-weekly-content--interactive-assignments)
 * Or jump into topics that interest you most using [the content table below](#-weekly-content--interactive-assignments)
+
+While the video lectures are designed to be self-contained for modular learning, the book provides a more cohesive experience by tracing a single, complex design example and its intricate nuances across multiple chapters. If you wish to explore these advanced details in depth, you can [purchase the book here]([https://www.manning.com/books/grokking-relational-database-design](https://mng.bz/PRER).
 
 If you find this course helpful, consider giving this repo a star ⭐️, sharing it with your network, and subscribing to [**@StructuredCS on YouTube**](https://www.youtube.com/@structuredcs). Your support helps more learners discover quality, accessible resources. 
 
