@@ -11,7 +11,7 @@ Each lesson is a short video that stands on its own. Each week ends with a quiz,
 <table>
 <tr>
 <td width="50%" valign="top"><sub><b>START HERE</b></sub><br><a href="https://www.youtube.com/watch?v=p5W4cVlVKqQ&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/p5W4cVlVKqQ/maxresdefault.jpg" width="400" alt=""></a><br><a href="https://www.youtube.com/watch?v=p5W4cVlVKqQ&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>Relational Databases for Beginners: Tables, Entities, Keys &amp; SQL</b></a><br><sub>Lesson 1 · 14 min · the most-watched lesson in the course</sub></td>
-<td width="50%" valign="top"><sub><b>NEW</b></sub><br><a href="https://www.youtube.com/watch?v=rBdDNG6ExL4&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/rBdDNG6ExL4/maxresdefault.jpg" width="400" alt=""></a><br><a href="https://www.youtube.com/watch?v=rBdDNG6ExL4&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>B+ Tree Insertion and Deletion, Step by Step</b></a><br><sub>12 min · Split, borrow and merge on one example tree, then a look inside a real PostgreSQL index.</sub></td>
+<td width="50%" valign="top"><sub><b>NEW</b></sub><br><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/DE0ccoOsH5I/maxresdefault.jpg" width="400" alt=""></a><br><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>BCNF vs 3NF: Why a 3NF Table Still Breaks</b></a><br><sub>13 min · Remade with a corrected example: a 3NF table that still breaks, what BCNF fixes, and what it costs.</sub></td>
 </tr>
 </table>
 
@@ -24,7 +24,7 @@ Each lesson is a short video that stands on its own. Each week ends with a quiz,
 | 3 | [How database design works](#week-3-how-database-design-works) | 3 · 30 min | [Quiz 3](https://docs.google.com/document/d/1ncB9W9wnSYa34WHh3ls5D8QJ0Pq0cr6VU-xWpwwUD5Q/edit?usp=sharing) |
 | 4 | [Keys and data types](#week-4-keys-and-data-types) | 4 · 37 min | [Quiz 4](https://docs.google.com/document/d/1YbfLeU9WXXLWFP4Bs6WSQIejZmvw5WlkXCb9IaJazLE/edit?usp=sharing) · [Quiz 5](https://docs.google.com/document/d/1Ovw6qLgP1iCat2UHCjGRWdLgfhK8KprZIFstyC-fo-Q/edit?usp=sharing) |
 | 5 | [Relationships and ER diagrams](#week-5-relationships-and-er-diagrams) | 5 · 60 min | [Quiz 6](https://docs.google.com/document/d/1yxHbHpghFsUBjo1DOar1zM2bWRdewMiwMalBIOZDEfM/edit?usp=sharing) · [Assignment 1](https://docs.google.com/document/d/1M4kFbziIFx3Gx1fa7isF7msmTLk-IDwE1kB9gHEwuOs/edit?usp=sharing) · [Quiz 7](https://docs.google.com/document/d/1cpQ84IX9PKwUB5eqPJiVvQVZO-zF3HPT-mhTZPqAf4Y/edit?usp=sharing) |
-| 6 | [Normalization](#week-6-normalization) | 4 · 47 min | [Quiz 8](https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing) |
+| 6 | [Normalization](#week-6-normalization) | 4 · 53 min | [Quiz 8](https://docs.google.com/document/d/14ipf_2HhrR4ZjHY89rN0ZV7M4abGOkjSZaO9pXmcs4A/edit?usp=sharing) |
 | 7 | [Constraints](#week-7-constraints) | 3 · 42 min | [Quiz 9](https://docs.google.com/document/d/1ghW_vhM6EBjpZwaLyD5Esi3DQa8_DwiQjXaqxfi80sU/edit?usp=sharing) |
 | 8 | [Security and performance](#week-8-security-and-performance) | 3 · 46 min | [Assignment 2](https://docs.google.com/document/d/1QBV7v6-tvk2qj0TJWwx4MZjL_cxHbQUJyj9pwfWHNeM/edit?usp=sharing) · [Quiz 10](https://docs.google.com/document/d/1VXB7rMIFFMoED3MzUf0ryfPOZFKoeSF8aGDjv2ImDN4/edit?usp=sharing) |
 
@@ -116,7 +116,7 @@ Draw relationships in an ER diagram and turn each kind into tables. <sub>5 lesso
 
 ### Week 6: Normalization
 
-1NF to BCNF, one dependency problem at a time. <sub>4 lessons · 47 min</sub>
+1NF to BCNF, one dependency problem at a time. <sub>4 lessons · 53 min</sub>
 
 <table>
 <tr>
@@ -125,7 +125,7 @@ Draw relationships in an ER diagram and turn each kind into tables. <sub>5 lesso
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=LXDYA6e4Scg&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/LXDYA6e4Scg/mqdefault.jpg" width="240" alt=""></a><br><a href="https://www.youtube.com/watch?v=LXDYA6e4Scg&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>Third Normal Form (3NF): Transitive Dependency</b></a><br><sub>14 min</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=rAu91apIU5M&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/rAu91apIU5M/mqdefault.jpg" width="240" alt=""></a><br><a href="https://www.youtube.com/watch?v=rAu91apIU5M&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>BCNF vs 3NF: Why 3NF Isn't Enough</b></a><br><sub>7 min</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/DE0ccoOsH5I/mqdefault.jpg" width="240" alt=""></a><br><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>BCNF vs 3NF: Why a 3NF Table Still Breaks</b></a><br><sub>13 min</sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
