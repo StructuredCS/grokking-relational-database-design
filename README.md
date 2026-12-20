@@ -125,7 +125,7 @@ Draw relationships in an ER diagram and turn each kind into tables. <sub>5 lesso
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=LXDYA6e4Scg&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/LXDYA6e4Scg/mqdefault.jpg" width="240" alt=""></a><br><a href="https://www.youtube.com/watch?v=LXDYA6e4Scg&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>Third Normal Form (3NF): Transitive Dependency</b></a><br><sub>14 min</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/DE0ccoOsH5I/mqdefault.jpg" width="240" alt=""></a><br><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>BCNF vs 3NF: Why a 3NF Table Still Breaks</b></a><br><sub>13 min</sub></td>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><img src="https://i.ytimg.com/vi/DE0ccoOsH5I/mqdefault.jpg" width="240" alt=""></a><br><a href="https://www.youtube.com/watch?v=DE0ccoOsH5I&list=PL3fg3zQpW0k4UO9eBDLdroADnB18ZAOgj"><b>BCNF vs 3NF: Why a 3NF Table Still Breaks</b></a><br><sub>13 min · <a href="https://github.com/StructuredCS/relational-database-examples/tree/main/bcnf-vs-3nf">code</a></sub></td>
 <td width="33%"></td>
 <td width="33%"></td>
 </tr>
@@ -179,7 +179,7 @@ Newer videos that go past the book, one topic each, with code you can run on Pos
 ## Practice, answers and code
 
 - **Quizzes and design projects** are linked under each week. Sample answers are in [answers.md](answers.md); try each one on your own first.
-- **Code for the lessons** is in the book's companion repo: [Neo-Hao/grokking-relational-database-design](https://github.com/Neo-Hao/grokking-relational-database-design).
+- **Code for the lessons** is in the book's companion repo: [Neo-Hao/grokking-relational-database-design](https://github.com/Neo-Hao/grokking-relational-database-design). A lesson remade with a new example has its own **code** link under its video instead.
 - **Code for the newer videos** is in [StructuredCS/relational-database-examples](https://github.com/StructuredCS/relational-database-examples), one folder per video.
 
 ## About
